@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portrait-source-audit"
+version = "0.1.0"
+description = "Zero-dependency Python library and CLI for inspecting portrait image headers and auditing visual-search public source links."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Face Lookup Team", email = "support@facelookup.net" }
+]
+keywords = ["portrait", "image-header", "visual-search", "url-validation", "audit"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://facelookup.net/"
+Repository = "https://github.com/facelookup/portrait-source-audit"
+Documentation = "https://portrait-source-audit.readthedocs.io/en/latest/"
+Issues = "https://github.com/facelookup/portrait-source-audit/issues"
+
+[project.scripts]
+portrait-source-audit = "portrait_source_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
